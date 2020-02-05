@@ -1,3 +1,8 @@
+## Virtual environments
+Anaconda uses virtual environments. Be sure you are in the tf virtual environment when doing tensorflow-related things. That should look like `(tf) hleonard@hleonard-024:$ `. To get into tf, use `conda activate tf`. To leave, use `conda deactivate`.
+
+## First time setup process
+
 1) Download anaconda from :  https://www.anaconda.com/distribution/
 
 2) Login with 
