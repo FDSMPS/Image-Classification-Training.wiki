@@ -41,11 +41,12 @@ ssh -N -f -L localhost:8888:localhost:8888 hleonard@129.128.215.225
 ```
 Now, we can use localhost:8888 to access the server.
 
-10) Add public key to git
+10) Create and add public key to git
 ```
-ssh-keygen -o
-cat 
-vim cd .ssh/
+ssh-keygen -o 
+cat .ssh/id_rsa.pub
+```
+And copy to https://github.com/settings/keys
 
 10) Clone the repo or pull to get new Machine Learning code
 ```
