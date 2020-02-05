@@ -1,0 +1,47 @@
+1) Download anaconda from :  https://www.anaconda.com/distribution/
+
+2) Login with 
+```
+ssh hleonard@129.128.215.225
+```
+3) Copy anaconda shell script to the VM with
+```
+scp Anaconda3-2019.10-Linux-x86_64.sh hleonard@129.128.215.225:/home/hleonard/
+```
+4) Run the bash script to install Anaconda on the VM with
+```
+bash Anaconda3-2019.10-Linux-x86_64.sh
+```
+Press enter many times, and agree to anything it suggests.
+
+5) Restart terminal to reset environment variables with
+```
+exit
+ssh hleonard@129.128.215.225
+```
+6) Install tensorflow and create a tensorflow virtual environment with
+```
+conda create -n tf tensorflow
+```
+7) Alter Jupyter notebook configurations to allow it to be opened by anything by creating and editing the config file.
+```
+jupyter notebook --generate-config
+vim .jupyter/jupyter_notebook_config.py
+```
+Find `#c.NotebookApp.ip = 'localhost' and change it to c.NotebookApp.ip = '*'`
+`:wq!` to save.
+
+8) Exit to get to local terminal
+```
+exit
+```
+9) Use port forwarding to run jupyter notebook on your local machine
+```
+ssh -N -f -L localhost:8888:localhost:8888 hleonard@129.128.215.225
+```
+Now, we can use localhost:8888 to access the server.
+
+10) Clone the repo or pull to get new Machine Learning code
+```
+git clone git@github.com:FDSMPS/Image-Classification-Training.git
+```
