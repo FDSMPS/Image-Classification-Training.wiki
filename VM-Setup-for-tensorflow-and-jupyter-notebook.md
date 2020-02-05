@@ -23,7 +23,12 @@ ssh hleonard@129.128.215.225
 ```
 conda create -n tf tensorflow
 ```
-7) Alter Jupyter notebook configurations to allow it to be opened by anything by creating and editing the config file.
+
+7) Install Pillow in tf virtual environment
+```
+conda install -c anaconda pillow
+```
+8) Alter Jupyter notebook configurations to allow it to be opened by anything by creating and editing the config file.
 ```
 jupyter notebook --generate-config
 vim .jupyter/jupyter_notebook_config.py
@@ -31,26 +36,32 @@ vim .jupyter/jupyter_notebook_config.py
 Find `#c.NotebookApp.ip = 'localhost' and change it to c.NotebookApp.ip = '*'`
 `:wq!` to save.
 
-8) Exit to get to local terminal
+9) Exit to get to local terminal
 ```
 exit
 ```
-9) Use port forwarding to run jupyter notebook on your local machine
+10) Use port forwarding to run jupyter notebook on your local machine
 ```
 ssh -N -f -L localhost:8888:localhost:8888 hleonard@129.128.215.225
 ```
 Now, we can use localhost:8888 to access the server.
 
-10) Create and add public key to git
+11) Create and add public key to git
 ```
 ssh-keygen -o 
 cat .ssh/id_rsa.pub
 ```
 And copy to https://github.com/settings/keys
 
-10) Clone the repo or pull to get new Machine Learning code
+12) Clone the repo or pull to get new Machine Learning code
 ```
 conda activate tf
 git clone git@github.com:FDSMPS/Image-Classification-Training.git
 git pull
 ```
+
+13) Run the model training with 
+```
+python FaceDetection_TrainModel.py 
+```
+
