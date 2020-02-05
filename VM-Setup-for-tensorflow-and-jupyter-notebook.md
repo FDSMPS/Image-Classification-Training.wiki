@@ -41,7 +41,15 @@ ssh -N -f -L localhost:8888:localhost:8888 hleonard@129.128.215.225
 ```
 Now, we can use localhost:8888 to access the server.
 
+10) Add public key to git
+```
+ssh-keygen -o
+cat 
+vim cd .ssh/
+
 10) Clone the repo or pull to get new Machine Learning code
 ```
+conda activate tf
 git clone git@github.com:FDSMPS/Image-Classification-Training.git
+git pull
 ```
