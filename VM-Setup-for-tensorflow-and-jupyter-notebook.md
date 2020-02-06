@@ -64,6 +64,10 @@ conda activate tf
 git clone git@github.com:FDSMPS/Image-Classification-Training.git
 git pull
 ```
+13) Getting the zipfile of the dataset from the google drive (after share settings have been changed in google drive). The directory should be in Image Classification Training.
+```
+wget --load-cookies /tmp/cookies.txt "https://docs.google.com/uc?export=download&confirm=$(wget --quiet --save-cookies /tmp/cookies.txt --keep-session-cookies --no-check-certificate 'https://docs.google.com/uc?export=download&id=1PwPk3q7HXqBrMhsGJyHGJ-uzvV39kg-Q' -O- | sed -rn 's/.*confirm=([0-9A-Za-z_]+).*/\1\n/p')&id=1PwPk3q7HXqBrMhsGJyHGJ-uzvV39kg-Q" -O DatasetZip && rm -rf /tmp/cookies.txt
+```
 
 13) Run the model training with 
 ```
